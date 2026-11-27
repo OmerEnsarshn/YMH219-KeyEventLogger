@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="560" viewBox="0 0 780 560">
+  <rect width="780" height="560" fill="#ffffff"/>
+  <rect width="780" height="95" fill="#233750"/>
+  <text x="20" y="34" fill="#ffffff" font-family="Segoe UI" font-size="22" font-weight="bold">Klavye Olayları - Eğitim Uygulaması</text>
+  <text x="22" y="70" fill="#dddddd" font-family="Segoe UI" font-size="15">Yalnızca bu pencere aktifken basılan tuşlar gösterilir.</text>
+  <text x="575" y="42" fill="#ffaaaa" font-family="Segoe UI" font-size="15" font-weight="bold">● KAYIT DURDU</text>
+  <rect x="0" y="95" width="780" height="55" fill="#eef2f7"/>
+  <rect x="14" y="108" width="100" height="32" rx="4" fill="#3b8f62"/><text x="36" y="130" fill="white" font-family="Segoe UI" font-size="14">Başlat</text>
+  <rect x="124" y="108" width="100" height="32" rx="4" fill="#c95f5f" opacity=".5"/><text x="148" y="130" fill="white" font-family="Segoe UI" font-size="14">Durdur</text>
+  <rect x="234" y="108" width="100" height="32" rx="4" fill="#467ba8"/><text x="255" y="130" fill="white" font-family="Segoe UI" font-size="14">Temizle</text>
+  <rect x="344" y="108" width="120" height="32" rx="4" fill="#b18a27"/><text x="362" y="130" fill="white" font-family="Segoe UI" font-size="14">TXT Kaydet</text>
+  <text x="22" y="190" fill="#555555" font-family="Consolas" font-size="16">Kayıt başlatıldığında tuş olayları burada görünecek.</text>
+</svg>
